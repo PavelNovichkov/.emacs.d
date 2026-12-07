@@ -46,7 +46,6 @@
     "tools/dictionary"
     "tools/gpg"
     "tools/link-hint"
-    "tools/llm"
     "tools/lsp"
     "tools/pass"
     "tools/pdf"
